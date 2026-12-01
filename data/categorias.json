@@ -1,44 +1,86 @@
 {
     "categorias": [
         {
+            "id": "tecnologia",
+            "nome": "Tecnologia",
+            "descricao": "Artigos sobre inovação, ciência, inteligência artificial, tendências, ferramentas digitais e evolução tecnológica.",
+            "tipo": [
+                "artigos",
+                "projetos"
+            ]
+        },
+        {
+            "id": "dentro-da-tecnologia",
+            "nome": "Dentro da Tecnologia",
+            "descricao": "Exploração detalhada da estrutura, dos componentes, dos materiais e dos princípios de funcionamento de dispositivos, equipamentos e sistemas tecnológicos.",
+            "tipo": [
+                "série de artigos"
+            ]
+        },
+        {
+            "id": "desenvolvimento-pessoal",
+            "nome": "Desenvolvimento Pessoal",
+            "descricao": "Reflexões sobre comportamento humano, aprendizagem, criatividade, produtividade, autoconhecimento e desenvolvimento intelectual.",
+            "tipo": [
+                "artigos"
+            ]
+        },
+        {
+            "id": "tutoriais",
+            "nome": "Tutoriais",
+            "descricao": "Guias práticos e explicações passo a passo sobre ferramentas, programas, linguagens de programação, dispositivos e procedimentos técnicos.",
+            "tipo": [
+                "artigos"
+            ]
+        },
+        {
+            "id": "experiencia",
+            "nome": "Experiência",
+            "descricao": "Relatos de experiências práticas, testes, experiências técnicas, descobertas, observações e aprendizagens resultantes da aplicação do conhecimento.",
+            "tipo": [
+                "artigos"
+            ]
+        },
+        {
             "id": "electronica",
             "nome": "Eletrónica",
             "descricao": "Circuitos, componentes, sistemas digitais e projetos eletrónicos.",
             "tipo": [
-                "artigos",
                 "projetos",
                 "servicos"
-            ]
+                ]
+            
         },
         {
             "id": "programacao",
             "nome": "Programação",
-            "descricao": "Desenvolvimento de software, algoritmos, linguagens e aplicações.",
+            "descricao":"Desenvolvimento de software, algoritmos, linguagens e aplicações.",
             "tipo": [
-                "artigos",
                 "projetos",
                 "servicos"
-            ]
+                ]
+            
         },
         {
             "id": "automacao",
             "nome": "Automação",
             "descricao": "Sistemas de controlo automático, sensores, atuadores e processos.",
             "tipo": [
-                "artigos",
                 "projetos",
                 "servicos"
-            ]
+                ]
+            
         },
         {
             "id": "robotica",
             "nome": "Robótica",
             "descricao": "Robôs, sistemas inteligentes, sensores, atuadores e controlo.",
             "tipo": [
-                "artigos",
                 "projetos",
-                "servicos"
-            ]
+                "servicos",
+                "artigos"
+                ]
+            
         },
         {
             "id": "telecomunicacoes",
@@ -47,16 +89,8 @@
             "tipo": [
                 "artigos",
                 "projetos"
-            ]
-        },
-        {
-            "id": "tecnologia",
-            "nome": "Tecnologia",
-            "descricao": "Tecnologia, inovação, ferramentas digitais e tendências tecnológicas.",
-            "tipo": [
-                "artigos",
-                "projetos"
-            ]
+                ]
+            
         },
         {
             "id": "design",
@@ -65,7 +99,8 @@
             "tipo": [
                 "artigos",
                 "servicos"
-            ]
+                ]
+            
         },
         {
             "id": "informatica",
@@ -74,7 +109,8 @@
             "tipo": [
                 "artigos",
                 "servicos"
-            ]
+                ]
+            
         }
     ]
 }
